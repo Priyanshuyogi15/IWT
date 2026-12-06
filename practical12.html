@@ -1,0 +1,47 @@
+<!-- Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors, Specificity &amp; Inheritance</title>
+  <style>
+    /* Inheritance: inherited by child elements */
+    body {
+      font-family: Arial, sans-serif;
+      color: #1e293b;
+      padding: 20px;
+    }
+    /* Element Selector (Specificity: 0,0,1) */
+    h1 { color: #334155; }
+    /* Class Selector (Specificity: 0,1,0) */
+    .title { color: #1d4ed8; }
+    /* ID Selector (Specificity: 1,0,0) - highest among these */
+    #profile-heading {
+      color: #b91c1c;
+      border-bottom: 2px solid #b91c1c;
+    }
+    /* Combined Selectors */
+    .profile > p { line-height: 1.6; }
+    ul.skills li.top { font-weight: bold; color: #047857; }
+    /* Attribute Selectors */
+    a[target="_blank"] { color: #2563eb; text-decoration: none; }
+    input[type="email"] { border: 2px solid #0284c7; padding: 6px; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <h1 id="profile-heading" class="title">Riya Verma &mdash; Student Profile</h1>
+    <p>This text inherits font-family and color from the <code>body</code> element.</p>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li class="top">HTML5 &amp; CSS3</li>
+      <li class="top">Responsive Web Design</li>
+      <li>Python Programming</li>
+    </ul>
+    <p>GitHub: <a href="https://github.com" target="_blank">Visit Profile</a></p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" value="riya.verma@chitkara.edu.in" readonly>
+  </div>
+</body>
+</html>

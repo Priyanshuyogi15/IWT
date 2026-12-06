@@ -1,0 +1,62 @@
+<!-- Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Chronicle - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { font-size: 16px; }
+    body { margin: 0; font-family: Georgia, serif; background: #f8fafc; }
+    header {
+      min-height: 20vh;
+      background: #1e293b;
+      color: #fff;
+      padding: 3vh 5vw;
+    }
+    .news-container {
+      width: 92vw;
+      max-width: 1150px;
+      margin: 1.5rem auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    .article-card {
+      background: #fff;
+      padding: 1.25rem;
+      border-top: 4px solid #dc2626;
+      border-radius: 6px;
+    }
+    /* Tablet Breakpoint */
+    @media (min-width: 600px) {
+      .news-container { grid-template-columns: repeat(2, 1fr); }
+    }
+    /* Desktop Breakpoint */
+    @media (min-width: 992px) {
+      .news-container { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Campus Chronicle</h1>
+    <p>Responsive News Portal for Mobile, Tablet, and Desktop</p>
+  </header>
+  <main class="news-container">
+    <article class="article-card">
+      <h2>Annual Web Hackathon</h2>
+      <p>Students build responsive web applications during a 24-hour coding event.</p>
+    </article>
+    <article class="article-card">
+      <h2>New Cloud Computing Lab</h2>
+      <p>High-performance servers installed for student research and deployment.</p>
+    </article>
+    <article class="article-card">
+      <h2>Tech Symposium 2026</h2>
+      <p>Registrations open for paper presentations and UI/UX competitions.</p>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!-- Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. -->
+<!-- File 1: index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal &amp; External CSS</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Internal CSS -->
+  <style>
+    .internal-section {
+      background-color: #eef2ff;
+      border-left: 4px solid #4f46e5;
+      padding: 1rem;
+      margin: 1rem 0;
+      font-family: Georgia, serif;
+    }
+    .internal-section h2 {
+      color: rgb(67, 56, 202);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Inline CSS -->
+  <header style="background-color: #b91c1c; color: #ffffff; padding: 20px; text-align: center;">
+    <h1 style="margin: 0; font-size: 2rem;">CSS3 Styling Demonstration</h1>
+    <p style="font-style: italic;">Inline, Internal, and External Stylesheets</p>
+  </header>
+  <main class="container">
+    <section class="internal-section">
+      <h2>Internal CSS Example</h2>
+      <p>Styled using internal CSS with relative <code>rem</code> units and RGB color values.</p>
+    </section>
+    <section class="external-section">
+      <h2>External CSS Example</h2>
+      <p class="intro-text">Styled using <strong>style.css</strong> with hex colors, typography, and line-height.</p>
+    </section>
+  </main>
+</body>
+</html>
+
+<!--
+/* File 2: style.css */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1f2937;
+  margin: 0;
+}
+.container {
+  width: 85%;
+  max-width: 850px;
+  margin: 20px auto;
+}
+.external-section {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 20px;
+  border-radius: 6px;
+}
+.external-section h2 {
+  color: #047857;
+  text-decoration: underline;
+}
+.intro-text {
+  font-size: 1.05em;
+  text-align: justify;
+}
+-->

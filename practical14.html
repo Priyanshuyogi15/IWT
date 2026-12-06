@@ -1,0 +1,68 @@
+<!-- Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafeteria Menu - CSS Flexbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #fffbeb; }
+    header {
+      background: #9a3412;
+      color: #fff;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-grid {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 25px;
+      max-width: 1050px;
+      margin: auto;
+    }
+    .menu-card {
+      flex: 1 1 280px;
+      background: #fff;
+      border: 1px solid #fed7aa;
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px dashed #fdba74;
+    }
+    .price { font-weight: bold; color: #c2410c; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara Cafeteria Menu</h1>
+    <span>Fresh &amp; Hygienic</span>
+  </header>
+  <main class="menu-grid">
+    <div class="menu-card">
+      <div class="title-row"><h3>Paneer Tikka Wrap</h3><span class="price">&#8377;90</span></div>
+      <p>Grilled cottage cheese with mint chutney and fresh vegetables.</p>
+    </div>
+    <div class="menu-card">
+      <div class="title-row"><h3>Masala Dosa</h3><span class="price">&#8377;85</span></div>
+      <p>Crispy rice crepe served with spiced potato filling and sambar.</p>
+    </div>
+    <div class="menu-card">
+      <div class="title-row"><h3>Cold Coffee</h3><span class="price">&#8377;70</span></div>
+      <p>Chilled espresso blended with milk and dark chocolate syrup.</p>
+    </div>
+  </main>
+</body>
+</html>

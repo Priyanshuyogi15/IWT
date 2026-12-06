@@ -1,0 +1,59 @@
+<!-- Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box Model - Product Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f5f9;
+      padding: 30px;
+      text-align: center;
+    }
+    .card {
+      display: inline-block;
+      width: 280px;
+      height: 360px;
+      margin: 15px;
+      padding: 20px;
+      border: 2px solid #cbd5e1;
+      border-radius: 10px;
+      background-color: #ffffff;
+      text-align: left;
+      vertical-align: top;
+    }
+    .card img {
+      width: 100%;
+      height: 140px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #059669;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Web Hosting Services</h1>
+  <div class="card">
+    <img src="https://via.placeholder.com/240x140.png?text=Basic+Plan" alt="Basic Plan">
+    <h3>Student Starter Plan</h3>
+    <p>10 GB SSD Storage, Free SSL Certificate, and Custom Domain.</p>
+    <div class="price">&#8377;199 / month</div>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/240x140.png?text=Pro+Plan" alt="Pro Plan">
+    <h3>Developer Pro Plan</h3>
+    <p>50 GB NVMe Storage, Daily Automated Backups, and 24/7 Support.</p>
+    <div class="price">&#8377;499 / month</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!-- Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code. -->
+<!-- Experiment 20: Corrected & W3C Validated College Webpage -->
+<!--
+  ERRORS IDENTIFIED & FIXED USING DEVTOOLS & W3C VALIDATOR:
+  1. Unclosed <nav> and <div> tags causing layout alignment issues.
+  2. Broken anchor link (#departmnt -> fixed to #departments).
+  3. Missing alt attribute on <img> and invalid CSS property (align: center -> text-align: center).
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara University - Validated College Webpage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #1e293b; }
+    header { background-color: #b91c1c; color: #ffffff; padding: 20px; text-align: center; }
+    nav { background-color: #1e293b; padding: 10px; text-align: center; }
+    nav a { color: #ffffff; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+    .box { border: 1px solid #cbd5e1; padding: 15px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara University Institute of Engineering &amp; Technology</h1>
+  </header>
+  <nav>
+    <a href="#departments">Departments</a>
+    <a href="#admissions">Admissions</a>
+  </nav>
+  <main>
+    <section id="departments" class="box">
+      <h2>Academic Departments</h2>
+      <p>Computer Science &amp; Engineering, Electronics, and Mechanical Engineering.</p>
+      <img src="https://via.placeholder.com/600x180.png?text=Chitkara+Campus"
+           alt="Chitkara University Academic Block" width="600" height="180">
+    </section>
+  </main>
+</body>
+</html>

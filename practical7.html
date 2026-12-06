@@ -1,0 +1,45 @@
+<!-- Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Student Registration Form</title>
+</head>
+<body>
+  <h1>Student Registration Form (With HTML5 Validation)</h1>
+  <form action="#" method="post">
+    <p>
+      <label for="sname">Full Name (3-40 letters):</label><br>
+      <input type="text" id="sname" name="sname" required minlength="3" maxlength="40"
+             pattern="[A-Za-z\s]+" title="Only alphabets and spaces allowed (3-40 characters)">
+    </p>
+    <p>
+      <label for="email">University Email:</label><br>
+      <input type="email" id="email" name="email" required placeholder="student@chitkara.edu.in">
+    </p>
+    <p>
+      <label for="roll">Roll Number (10 digits):</label><br>
+      <input type="text" id="roll" name="roll" required pattern="[0-9]{10}" maxlength="10"
+             title="Enter a 10-digit numeric roll number">
+    </p>
+    <p>
+      <label for="age">Age (17 to 25):</label><br>
+      <input type="number" id="age" name="age" required min="17" max="25">
+    </p>
+    <p>
+      <label for="phone">Mobile Number (10 digits):</label><br>
+      <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}"
+             placeholder="9876543210" title="Enter valid 10-digit Indian mobile number">
+    </p>
+    <p>
+      <label for="pwd">Password (Min 8 chars, 1 uppercase, 1 digit):</label><br>
+      <input type="password" id="pwd" name="pwd" required minlength="8"
+             pattern="(?=.*\d)(?=.*[A-Z]).{8,}"
+             title="Must contain at least 1 uppercase letter, 1 digit, and 8+ characters">
+    </p>
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>

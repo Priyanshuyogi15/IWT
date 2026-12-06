@@ -1,0 +1,45 @@
+<!-- Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 25px; background: #f3f4f6; }
+    .box { max-width: 700px; margin: auto; background: #fff; padding: 25px; border-radius: 8px; }
+    /* Decorative ::before and ::after */
+    h1::before { content: "\2605 "; color: #eab308; }
+    h1::after { content: " \2605"; color: #eab308; }
+    /* Functional ::after for external links */
+    a.ext::after { content: " [External \2197]"; color: #2563eb; font-size: 0.9em; }
+    /* Pseudo-classes: :hover, :focus, :nth-child, :first-letter */
+    li { padding: 8px; }
+    li:nth-child(odd) { background: #f9fafb; }
+    li:hover { background: #dbeafe; }
+    li.urgent::before {
+      content: "NEW ";
+      background: #dc2626;
+      color: #fff;
+      padding: 2px 5px;
+      font-size: 11px;
+      border-radius: 3px;
+    }
+    p::first-letter { font-size: 1.8rem; font-weight: bold; color: #b91c1c; }
+    input:focus { border: 2px solid #2563eb; background: #eff6ff; outline: none; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>University Notice Board</h1>
+    <p>Important updates styled using CSS pseudo-classes and pseudo-elements.</p>
+    <ul>
+      <li class="urgent">CAT-1 Practical Examination Dates Announced</li>
+      <li>Web Development Workshop on Saturday</li>
+      <li class="urgent">GitHub Pages Submission Link Active</li>
+    </ul>
+    <p>Reference: <a href="https://developer.mozilla.org" class="ext" target="_blank">MDN Docs</a></p>
+    <input type="text" placeholder="Focus here to test :focus">
+  </div>
+</body>
+</html>

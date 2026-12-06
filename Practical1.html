@@ -1,0 +1,29 @@
+<!-- Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools. -->
+<!-- Experiment 1: Client-Server Architecture & Observing HTTP Requests/Responses -->
+<!--
+  HOW TO OBSERVE IN BROWSER DEVELOPER TOOLS:
+  1. Open this HTML file in Google Chrome / Microsoft Edge.
+  2. Press F12 (or Ctrl + Shift + I) to open Browser Developer Tools.
+  3. Click on the "Network" tab and reload the page (Ctrl + R).
+  4. Click on the loaded document (index.html) to inspect:
+     - Request URL, Request Method (GET), and Status Code (200 OK)
+     - Request Headers (User-Agent, Accept, Host) and Response Headers (Content-Type)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 - Client-Server &amp; HTTP Demo</title>
+</head>
+<body>
+  <h1>Client–Server Architecture &amp; HTTP Request-Response</h1>
+  <p><strong>Client:</strong> Web Browser sends an HTTP Request (GET/POST) to the server.</p>
+  <p><strong>Server:</strong> Web Server processes the request and sends back an HTTP Response (Status Code + HTML/CSS/JS).</p>
+  <form action="#response" method="get">
+    <label for="student">Enter Student Name:</label>
+    <input type="text" id="student" name="student" placeholder="Your Name" required>
+    <button type="submit">Send HTTP GET Request</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!-- Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+    header { background: #1e293b; color: #fff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; text-decoration: none; margin-left: 18px; font-weight: bold; }
+    .container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+    .card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+    .btn { background: #2563eb; color: #fff; border: none; padding: 10px 16px; border-radius: 5px; cursor: pointer; }
+    .feedback { margin-top: 12px; padding: 10px; background: #dcfce7; color: #166534; border: 1px solid #86efac; border-radius: 4px; display: none; }
+    input, select { width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Chitkara Student Portal</strong></div>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#query">Support</a>
+    </nav>
+  </header>
+  <div class="container">
+    <section id="dashboard" class="card">
+      <h2>Student Dashboard</h2>
+      <p>Access your semester courses, attendance summary, and academic support from one place.</p>
+      <button class="btn" onclick="document.getElementById('courses').scrollIntoView()">View Courses</button>
+    </section>
+    <section id="courses" class="card">
+      <h2>Enrolled Courses</h2>
+      <ul>
+        <li><strong>26CSE0106:</strong> Introduction to Web Technologies</li>
+        <li><strong>26CSE0101:</strong> Problem Solving using Python</li>
+      </ul>
+    </section>
+    <section id="query" class="card">
+      <h2>Submit Academic Query</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block';">
+        <label for="topic">Category:</label>
+        <select id="topic">
+          <option>Attendance / Timetable</option>
+          <option>Lab Submission</option>
+        </select>
+        <label for="desc">Query Description:</label>
+        <input type="text" id="desc" placeholder="Enter your query..." required>
+        <button type="submit" class="btn">Submit Query</button>
+      </form>
+      <div id="msg" class="feedback">Query submitted successfully! Reference ID: #CU2026</div>
+    </section>
+  </div>
+</body>
+</html>
